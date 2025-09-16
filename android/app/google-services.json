@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "27933699867",
+    "project_id": "chat-app-gamal",
+    "storage_bucket": "chat-app-gamal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27933699867:android:90c9d8ce0d6af4f1bbadbe",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8L9wCq3S1aBzTdThyc-BkSFI-47d0ykI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
